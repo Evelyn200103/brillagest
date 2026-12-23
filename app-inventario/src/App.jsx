@@ -30,7 +30,7 @@ const CATEGORIAS = [
   'Argollas', 'Tobilleras', 'Relojes'
 ];
 
-const MATERIALES = ['Oro 18k', 'Oro 10k', 'Plata 925'];
+const MATERIALES = ['Oro 18k', 'Oro 10k', 'Plata 925', 'Oro plata'];
 
 const FORM_VACIO = {
   nombre: '', categoria: 'Anillos', material: 'Oro 18k',

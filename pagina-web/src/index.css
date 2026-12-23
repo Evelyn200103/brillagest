@@ -1423,7 +1423,7 @@ button.tarjeta:focus-visible,
 }
 
 /* ---------- Aparecer al bajar con el scroll ---------- */
-.con-aparecer :is(.tarjeta, .tarjeta-categoria, .seccion-cabecera, .subtitulo-seccion, .panel, .detalle, .franja-fila > div):not(.visible) {
+.con-aparecer :is(.tarjeta, .tarjeta-categoria, .tarjeta-coleccion, .seccion-cabecera, .subtitulo-seccion, .panel, .detalle, .franja-fila > div):not(.visible) {
   opacity: 0;
 }
 
@@ -1440,7 +1440,118 @@ button.tarjeta:focus-visible,
     transition: none !important;
   }
 
-  .con-aparecer :is(.tarjeta, .tarjeta-categoria, .seccion-cabecera, .subtitulo-seccion, .panel, .detalle, .franja-fila > div):not(.visible) {
+  .con-aparecer :is(.tarjeta, .tarjeta-categoria, .tarjeta-coleccion, .seccion-cabecera, .subtitulo-seccion, .panel, .detalle, .franja-fila > div):not(.visible) {
     opacity: 1;
   }
+}
+
+/* ---------- Colecciones: Plata, Oro 18k, Oro 10k, Oro plata y Relojes ---------- */
+.grid-colecciones {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.tarjeta-coleccion {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 1.5rem 0.8rem 1.2rem;
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  color: var(--texto);
+  font: inherit;
+  cursor: pointer;
+  box-shadow: var(--sombra);
+  transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1), border-color 0.3s, box-shadow 0.35s;
+}
+
+.tarjeta-coleccion:hover {
+  transform: translateY(-6px);
+  border-color: var(--dorado);
+  box-shadow: 0 18px 40px rgba(20, 35, 27, 0.14);
+}
+
+.tarjeta-coleccion:focus-visible {
+  outline: 2px solid var(--dorado);
+  outline-offset: 2px;
+}
+
+.tarjeta-coleccion.activo {
+  border-color: var(--dorado);
+  background: var(--verde-suave);
+}
+
+/* Círculo con el color del metal */
+.coleccion-medalla {
+  display: grid;
+  place-items: center;
+  width: 84px;
+  height: 84px;
+  margin-bottom: 0.6rem;
+  border-radius: 50%;
+  background: var(--metal);
+  box-shadow: inset 0 2px 6px rgba(255, 255, 255, 0.55), inset 0 -4px 10px rgba(0, 0, 0, 0.18);
+}
+
+.coleccion-medalla svg {
+  width: 46px;
+  height: 46px;
+  color: var(--metal-linea);
+  transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.tarjeta-coleccion:hover .coleccion-medalla svg {
+  transform: scale(1.12) rotate(-4deg);
+}
+
+.coleccion-titulo {
+  font-family: var(--letra-titulo);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.coleccion-detalle {
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--texto-suave);
+}
+
+.coleccion-total {
+  margin-top: 0.4rem;
+  font-family: var(--letra-numero);
+  font-size: 0.72rem;
+  color: var(--dorado-texto);
+}
+
+.metal-plata {
+  --metal: linear-gradient(135deg, #f4f5f6, #c9cdd2 55%, #e8eaec);
+  --metal-linea: #4d5660;
+}
+
+.metal-oro18 {
+  --metal: linear-gradient(135deg, #f3d488, #c89432 55%, #e9c063);
+  --metal-linea: #5a3d0c;
+}
+
+.metal-oro10 {
+  --metal: linear-gradient(135deg, #f7e6b8, #dcc07a 55%, #f0dca4);
+  --metal-linea: #6b5420;
+}
+
+.metal-oroplata {
+  --metal: linear-gradient(135deg, #f3d488 0%, #d3a648 48%, #cfd3d8 52%, #eef0f2 100%);
+  --metal-linea: #4a3d24;
+}
+
+.metal-relojes {
+  --metal: linear-gradient(135deg, #1b6a47, #0f3d2a);
+  --metal-linea: #e2c47f;
 }

@@ -37,7 +37,7 @@ function PiePagina() {
         <div>
           <h3 className="pie-titulo">Tienda</h3>
           <ul className="pie-lista">
-            <li>Oro 18k · Oro 10k · Plata 925</li>
+            <li>Oro 18k · Oro 10k · Plata 925 · Oro plata</li>
             <li>Relojes</li>
           </ul>
         </div>

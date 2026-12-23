@@ -7,7 +7,7 @@ import IconoCategoria from './IconoCategoria';
 const DIAPOSITIVAS = [
   {
     estilo: 'claro',
-    etiqueta: 'Oro 18k · Oro 10k · Plata 925',
+    etiqueta: 'Oro 18k · Oro 10k · Plata 925 · Oro plata',
     titulo: 'Tu brillo es único',
     texto: 'Descubre el catálogo de Joyería Sánchez, actualizado en tiempo real desde nuestro inventario.',
     boton: 'Ver catálogo',
@@ -16,11 +16,11 @@ const DIAPOSITIVAS = [
   },
   {
     estilo: 'esmeralda',
-    etiqueta: 'Anillos · Cadenas · Pulseras · Dijes',
+    etiqueta: 'Plata · Oro · Oro plata · Relojes',
     titulo: 'Joyas para toda la vida',
-    texto: 'Encuentra la pieza perfecta en nuestras categorías, desde argollas de matrimonio hasta candongas.',
-    boton: 'Explorar por categoría',
-    destino: 'categorias',
+    texto: 'Explora nuestras colecciones de plata, oro y oro plata, y los relojes de las marcas que manejamos.',
+    boton: 'Ver colecciones',
+    destino: 'colecciones',
     dibujo: 'Anillos'
   },
   {

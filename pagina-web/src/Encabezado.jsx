@@ -3,7 +3,7 @@ import LogoJoyeria from './LogoJoyeria';
 
 const OPCIONES = [
   { id: 'todos', texto: 'Todos los productos' },
-  { id: 'categorias', texto: 'Por categoría' },
+  { id: 'colecciones', texto: 'Colecciones' },
   { id: 'disponibilidad', texto: 'Consultar disponibilidad' }
 ];
 

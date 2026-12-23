@@ -2,7 +2,7 @@ import { useEffect } from 'react';
 
 // Hace que las tarjetas y secciones aparezcan suavemente cuando
 // la persona baja con el scroll y llegan a la pantalla.
-const ELEMENTOS = '.tarjeta, .tarjeta-categoria, .seccion-cabecera, .subtitulo-seccion, .panel, .detalle, .franja-fila > div';
+const ELEMENTOS = '.tarjeta, .tarjeta-categoria, .tarjeta-coleccion, .seccion-cabecera, .subtitulo-seccion, .panel, .detalle, .franja-fila > div';
 
 function useAparecer() {
   useEffect(() => {

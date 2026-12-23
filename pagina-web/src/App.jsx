@@ -2,7 +2,7 @@ import { useState } from 'react';
 import Encabezado from './Encabezado';
 import PiePagina from './PiePagina';
 import CatalogoProductos from './CatalogoProductos';
-import CatalogoCategorias from './CatalogoCategorias';
+import CatalogoColecciones from './CatalogoColecciones';
 import DisponibilidadProducto from './DisponibilidadProducto';
 import CintaAnuncios from './CintaAnuncios';
 import BannerPortada from './BannerPortada';
@@ -37,8 +37,8 @@ function App() {
   let contenido;
   if (detalleId) {
     contenido = <DetalleProducto id={detalleId} onVolver={() => setDetalleId(null)} />;
-  } else if (vista === 'categorias') {
-    contenido = <CatalogoCategorias />;
+  } else if (vista === 'colecciones') {
+    contenido = <CatalogoColecciones />;
   } else if (vista === 'disponibilidad') {
     contenido = <DisponibilidadProducto />;
   } else {
